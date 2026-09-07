@@ -7,3 +7,5 @@ coverage/
 android/app/google-services.json
 .env*
 !.env.example
+
+.firebase/
