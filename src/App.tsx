@@ -10,6 +10,8 @@ import { WeaponsArmory } from './components/WeaponsArmory';
 import { GtaLoreRadioView } from './components/GtaLoreRadioView';
 import { SanAndreasRadarMap } from './components/SanAndreasRadarMap';
 import { PoliceScannerAndPager } from './components/PoliceScannerAndPager';
+import { FirebaseAuthPanel } from './components/FirebaseAuthPanel';
+import { ImmersiveBroadcast } from './components/ImmersiveBroadcast';
 
 const DEFAULT_COMPLETED_MISSIONS = ['big-smoke', 'ryder'];
 const DEVICE_ID_STORAGE_KEY = 'gta_sa_device_id';
@@ -139,6 +141,7 @@ export function App() {
     <div className="min-h-screen bg-[#07090f] text-slate-100 flex flex-col font-sans selection:bg-emerald-500 selection:text-black">
       {/* Top Developer Verification Banner */}
       <DeveloperBanner />
+      <div className="auth-dock"><FirebaseAuthPanel /></div>
 
       {/* GTA HUD Header with Clock, Minimap, Money, Wanted Stars */}
       <GtaHudHeader
@@ -156,6 +159,7 @@ export function App() {
 
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 sm:py-8">
+        <ImmersiveBroadcast />
         {activeSection === 'missions' && (
           <MissionList
             missions={MISSIONS_DATA}

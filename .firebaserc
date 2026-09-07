@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "gamesiteonline-tz"
+  },
+  "targets": {
+    "gamesiteonline-tz": {
+      "hosting": {
+        "gta-sa-full": ["gta-sa-full"]
+      }
+    }
+  }
+}
