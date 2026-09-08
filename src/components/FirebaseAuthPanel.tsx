@@ -28,6 +28,24 @@ const providerLabels: Record<AuthProviderId, string> = {
   apple: 'Apple',
 };
 
+function readableAuthError(error: unknown) {
+  const code = typeof error === 'object' && error && 'code' in error ? String((error as { code?: string }).code) : '';
+  const messages: Record<string, string> = {
+    'auth/invalid-credential': 'The email or password is incorrect.',
+    'auth/invalid-email': 'Enter a valid email address.',
+    'auth/missing-password': 'Enter your password.',
+    'auth/weak-password': 'Use a password with at least 6 characters.',
+    'auth/email-already-in-use': 'This email already has an account. Switch to Sign in.',
+    'auth/operation-not-allowed': 'Email authentication is not enabled in Firebase Console yet.',
+    'auth/popup-blocked': 'Your browser blocked the sign-in popup. Allow popups and try again.',
+    'auth/popup-closed-by-user': 'The sign-in window was closed before completion.',
+    'auth/unauthorized-domain': 'Add gta-sa-full.web.app to Firebase Authentication authorized domains.',
+    'auth/network-request-failed': 'Network connection failed. Check your connection and retry.',
+    'auth/too-many-requests': 'Too many attempts. Wait a moment before trying again.',
+  };
+  return messages[code] || (error instanceof Error ? error.message : 'Authentication failed. Check the Firebase provider settings.');
+}
+
 export function FirebaseAuthPanel() {
   const [user, setUser] = useState<User | null>(null);
   const [open, setOpen] = useState(false);
@@ -58,7 +76,7 @@ export function FirebaseAuthPanel() {
       await action();
       setMessage('Identity verified. Your progress is now synced to this account.');
     } catch (error) {
-      setMessage(error instanceof Error ? error.message : 'Authentication failed. Check the provider settings in Firebase Console.');
+      setMessage(readableAuthError(error));
     } finally {
       setBusy(false);
     }
@@ -66,6 +84,8 @@ export function FirebaseAuthPanel() {
 
   const handleEmail = () => run(async () => {
     if (!firebaseAuth) throw new Error('Firebase Auth is not configured for this deployment.');
+    if (!email.trim()) throw new Error('Enter your email address.');
+    if (password.length < 6) throw new Error('Use a password with at least 6 characters.');
     if (mode === 'signup') {
       const result = await createUserWithEmailAndPassword(firebaseAuth, email, password);
       if (displayName.trim()) await updateProfile(result.user, { displayName: displayName.trim() });

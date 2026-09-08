@@ -6,7 +6,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'in-the-beginning',
     title: 'In the Beginning / Sweet & Kendl',
     giver: 'Sweet Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-street.jpg',
     act: 'Los Santos',
     location: 'Ganton, Grove Street, Los Santos',
     difficulty: 'Easy',
@@ -41,31 +41,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The iconic Grove Street cul-de-sac with the Johnson family residence at sunset.',
         tag: 'Location',
         description: 'Heart of Grove Street Families territory in Ganton, featuring the iconic ring of houses and palm trees.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'Officer Frank Tenpenny and the corrupt C.R.A.S.H. police cruiser intercepting CJ.',
         tag: 'Antagonist',
         description: 'Officers Tenpenny and Pulaski extorting CJ and dumping him unarmed in rival Ballas turf.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'The high-speed BMX bicycle escape through the streets and flood channels of East Los Santos.',
         tag: 'Chase Sequence',
         description: 'CJ pedaling furiously behind Sweet as the Ballas burgundy Sabre sprays automatic gunfire.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'Los Santos cemetery where Beverly Johnson is laid to rest amidst family tensions.',
         tag: 'Cinematic',
         description: 'The funeral scene where Sweet confronts Carl for abandoning the family for five years.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'The Grove Street cul-de-sac celebration after escaping the Ballas ambush.',
         tag: 'Objective Complete',
         description: 'Sweet, Ryder, and Smoke welcome CJ back to Ganton and establish the home safehouse.'
@@ -100,7 +100,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'ryder',
     title: 'Ryder',
     giver: 'Ryder',
-    giverAvatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/cj-sunset.jpg',
     act: 'Los Santos',
     location: 'Ryder\'s House, Ganton, Los Santos',
     difficulty: 'Easy',
@@ -136,31 +136,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Old Reece\'s Hair and Facial Studio interior in Idlewood.',
         tag: 'Customization',
         description: 'Carl sitting in the vintage barber chair while Old Reece gives him a traditional high fade.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'The Well Stacked Pizza Co. restaurant counter before the botched stickup.',
         tag: 'Location',
         description: 'The greasy fast-food diner where Ryder attempts an ill-conceived robbery.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'Ryder\'s signature two-tone brown Picador pickup parked outside in Idlewood.',
         tag: 'Vehicle',
         description: 'The getaway vehicle used to ferry CJ and Ryder between Ganton and Idlewood.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'The pizza chef retaliating with a 12-gauge pump-action shotgun from behind the register.',
         tag: 'Action Sequence',
         description: 'The unexpected firefight erupting inside the fast food parlor.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'Speeding back down the Ganton boulevard to drop Ryder at his house.',
         tag: 'Getaway',
         description: 'Carl evading local sirens and returning Ryder to his front yard.'
@@ -194,7 +194,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'drive-thru',
     title: 'Drive-Thru',
     giver: 'Sweet Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/police-chase.jpg',
     act: 'Los Santos',
     location: 'Grove Street, Ganton, Los Santos',
     difficulty: 'Medium',
@@ -231,31 +231,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'The Cluckin\' Bell drive-thru lane in Willowfield where the legendary food order takes place.',
         tag: 'Iconic Moment',
         description: 'Big Smoke rattling off his legendary fast-food order through the crackling intercom.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'High-speed chase along the Los Santos railway line pursuing the Ballas Voodoo.',
         tag: 'Vehicle Chase',
         description: 'Carl staying glued to the rear bumper of the enemy sedan through busy intersections.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Ryder and Sweet leaning out the windows of the Glendale spraying automatic gunfire.',
         tag: 'Combat',
         description: 'Sparks and muzzle flash as Grove Street returns fire against the rival gang.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1527786356703-4b100091cd2c?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'The burning wreck of the Ballas lowrider after being shot to pieces.',
         tag: 'Explosion',
         description: 'The enemy car erupting in flames as Carl cuts off their escape toward Grove Street.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'Dropping Big Smoke at his two-story residence in Idlewood.',
         tag: 'Mission Passed',
         description: 'Big Smoke casually thanking Carl while finishing off his bag of chicken wings.'
@@ -289,7 +289,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'cesar-vialpando',
     title: 'Cesar Vialpando',
     giver: 'Sweet Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-families.png',
     act: 'Los Santos',
     location: 'Willowfield / Unity Station, Los Santos',
     difficulty: 'Medium',
@@ -326,31 +326,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'Loco Low Co. customization bay in Willowfield showing hydraulic installation.',
         tag: 'Mod Garage',
         description: 'Carl fitting custom chrome wire wheels and high-pressure hydraulic pumps to his lowrider.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1514316454349-750a7fd3da3a?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'The night crowd gathered at Unity Station for the lowrider bounce off.',
         tag: 'Atmosphere',
         description: 'Dozens of Azteca gang members surrounding the neon-lit asphalt ring.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Carl\'s Savanna launching its front suspension high into the air on beat.',
         tag: 'Hydraulic Action',
         description: 'Tapping directional switches to make the lowrider hop in synchronization with hip hop rhythms.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'Tense confrontation as Azteca members draw guns before Cesar intervenes.',
         tag: 'Story Cinematic',
         description: 'Cesar stepping between his gang members and CJ to shake Carl\'s hand with respect.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Cesar and Kendl driving off into the neon Los Santos night.',
         tag: 'Alliance Formed',
         description: 'The beginning of Carl\'s vital brotherhood with Cesar Vialpando.'
@@ -384,7 +384,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'the-green-sabre',
     title: 'The Green Sabre',
     giver: 'Sweet Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-street.jpg',
     act: 'Los Santos',
     location: 'Verdant Bluffs / Mulholland Intersection, Los Santos',
     difficulty: 'Hard',
@@ -420,31 +420,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The darkened alley beneath the Verdant Bluffs freeway where Cesar reveals the conspiracy.',
         tag: 'Betrayal',
         description: 'Carl peering through tinted glass as Big Smoke and Ryder shake hands with Officer Tenpenny.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'The infamous Green Sabre parked inside the garage—the vehicle that murdered Beverly Johnson.',
         tag: 'Evidence',
         description: 'The green vehicle that links Big Smoke and Ryder directly to CJ\'s mother\'s death.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'The bloody firefight beneath the Mulholland Intersection overpass.',
         tag: 'Shootout',
         description: 'Sweet pinned down behind his bullet-riddled Greenwood while dozens of Ballas close in.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'CJ holding off waves of Ballas as police sirens echo from all directions.',
         tag: 'Climax',
         description: 'Carl standing over his bleeding brother emptying his rifle into advancing gang members.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Officers Tenpenny and Pulaski handcuffing Carl in the rain before shipping him to the Badlands.',
         tag: 'Fall of Grove St.',
         description: 'Sweet is sent to prison hospital; Carl is exiled into the wilderness under Tenpenny\'s thumb.'
@@ -485,7 +485,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'badlands',
     title: 'Badlands',
     giver: 'Frank Tenpenny (C.R.A.S.H.)',
-    giverAvatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/cj-sunset.jpg',
     act: 'The Badlands',
     location: 'Angel Pine, Mount Chiliad, Whetstone',
     difficulty: 'Medium',
@@ -522,31 +522,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'The towering peak of Mount Chiliad shrouded in morning fog.',
         tag: 'Environment',
         description: 'The massive mountain range dominating Whetstone where the FBI safehouse is situated.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'The isolated mountain cabin where the federal informant is sequestered.',
         tag: 'Objective Location',
         description: 'Armed federal agents guarding the perimeter of the rustic timber cabin.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'Using the high-powered sniper scope from the ridge to acquire the target.',
         tag: 'Tactical Recon',
         description: 'Carl steadying his breath to take out the informant with a single shot.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'Photographing the deceased informant to satisfy Tenpenny\'s demand.',
         tag: 'Verification',
         description: 'Equipping the handheld 35mm camera to capture the clear facial photograph.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'Speeding down the winding dirt roads of Angel Pine on a Sanchez dirt bike.',
         tag: 'Descent',
         description: 'Returning to the village drop box to complete the contract.'
@@ -585,7 +585,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'are-you-going-to-san-fierro',
     title: 'Are You Going to San Fierro?',
     giver: 'The Truth',
-    giverAvatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/police-chase.jpg',
     act: 'The Badlands',
     location: 'Leafy Hollow, Flint County',
     difficulty: 'Medium',
@@ -622,31 +622,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1542385151-efd9000785a0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Using the flamethrower to burn the illicit crops across the Leafy Hollow terraces.',
         tag: 'Destruction',
         description: 'Carl sweeping jets of napalm across rows of cannabis plants while smoke billows into the sky.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'The police tactical chopper circling overhead shining its spotlight through the haze.',
         tag: 'Aerial Threat',
         description: 'The LSPD helicopter tracking the smoke plume from Leafy Hollow.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Carl aiming the shoulder-fired RPG-7 rocket launcher at the police helicopter.',
         tag: 'Heavy Weapon',
         description: 'Launching a rocket directly into the rotor blades of the circling aircraft.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'The Truth\'s iconic psychedelic painted camper van, "The Mothership".',
         tag: 'Vehicle',
         description: 'The flower-power camper van roaring down the country highway toward San Fierro.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'Arrival at the dilapidated Doherty garage in industrial San Fierro.',
         tag: 'New Territory',
         description: 'Carl inspecting the derelict garage that will serve as his new operations headquarters.'
@@ -682,7 +682,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'pier-69',
     title: 'Pier 69',
     giver: 'Wu Zi Mu (Woozie)',
-    giverAvatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-families.png',
     act: 'San Fierro',
     location: 'Pier 69, Esplanade North, San Fierro',
     difficulty: 'Hard',
@@ -719,31 +719,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'The picturesque wooden boardwalks of Pier 69 overlooking San Fierro Bay.',
         tag: 'Battleground',
         description: 'The seaside tourist pier turned into a three-way gang battle zone.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'Sniper vantage point across the street picking off San Fierro Rifa sentries.',
         tag: 'Sniper Combat',
         description: 'Carl peering through the telescopic sight to drop enemy rooftop spotters.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Cesar and CJ cornering T-Bone Mendez at the end of the boardwalk.',
         tag: 'Showdown',
         description: 'Emptying their sidearms simultaneously to finish off the brutal cartel enforcer.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'Ryder plunging off the pier into the churning waters of San Fierro Bay.',
         tag: 'Escape',
         description: 'The traitor fleeing in panic toward an offshore high-performance speedboat.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'High-speed boat duel across the waters near Gant Bridge.',
         tag: 'Maritime Chase',
         description: 'Carl firing drive-by rounds into Ryder\'s boat until it detonates beneath the suspension bridge.'
@@ -777,7 +777,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'yay-ka-boom-boom',
     title: 'Yay Ka-Boom-Boom',
     giver: 'Wu Zi Mu (Woozie)',
-    giverAvatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-street.jpg',
     act: 'San Fierro',
     location: 'Loco Syndicate Factory, Garcia, San Fierro',
     difficulty: 'Hard',
@@ -814,31 +814,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The bomb-rigged vehicle prepared at 8-Ball\'s garage in San Fierro.',
         tag: 'Payload',
         description: 'The innocuous-looking sedan packed with military-grade plastic explosives.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'Breaching the security gates of the Garcia chemical processing plant.',
         tag: 'Infiltration',
         description: 'Smashing through the reinforced gates while guards open fire from guard towers.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'Planting the timed explosive among the pressurized chemical vats.',
         tag: 'Demolition',
         description: 'Arming the digital timer in the heart of the subterranean narcotics lab.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'The 40-second frantic stairwell shootout ascending to ground level.',
         tag: 'Escape',
         description: 'Carl clearing heavily armed Rifa guards as emergency sirens wail.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'The spectacular vehicular leap over the security wall as the factory explodes.',
         tag: 'Grand Finale',
         description: 'Carl launching a sports car off the debris ramp while massive fireballs engulf Garcia.'
@@ -874,7 +874,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'black-project',
     title: 'Black Project',
     giver: 'The Truth',
-    giverAvatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/cj-sunset.jpg',
     act: 'The Desert',
     location: 'Area 69, Bone County',
     difficulty: 'Extreme',
@@ -914,31 +914,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'The imposing exterior fences, guard towers, and searchlights of Area 69.',
         tag: 'Restricted Facility',
         description: 'The top-secret military installation in Bone County under moonlight.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'Using Thermal Vision Goggles inside the subterranean laboratory corridors.',
         tag: 'Stealth Infiltration',
         description: 'Detecting military guards\' heat signatures through blast doors.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The security control deck where the surface SAM missile batteries are overridden.',
         tag: 'Sabotage',
         description: 'Disabling anti-aircraft defenses so CJ can fly freely upon escape.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'The glowing Experimental Jetpack resting on the subterranean launch platform.',
         tag: 'The Black Project',
         description: 'The $60 million classified rocket propulsion belt in the blast silo.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'CJ soaring over the desert mesas with twin rocket thrusters engaged.',
         tag: 'Escape',
         description: 'Hovering through the morning sky toward The Truth\'s rendezvous in Arco del Oeste.'
@@ -979,7 +979,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'the-meat-business',
     title: 'The Meat Business',
     giver: 'Ken Rosenberg',
-    giverAvatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/police-chase.jpg',
     act: 'Las Venturas',
     location: 'Sindacco Abattoir / Slaughterhouse, Las Venturas',
     difficulty: 'Medium',
@@ -1017,31 +1017,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'The blood-stained Sindacco meatpacking slaughterhouse in Las Venturas.',
         tag: 'Abattoir',
         description: 'The industrial meat processing plant where the deadly mafia shootout occurs.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'Using heavy hanging beef carcasses as bulletproof cover against automatic fire.',
         tag: 'Tactical Cover',
         description: 'Carl crouching behind chilled meat tracks while returning fire with a shotgun.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Flames spreading across the freezer room as mobsters barricade the exits.',
         tag: 'Hazard',
         description: 'Carl using a chemical fire extinguisher to clear an evacuation path for Ken.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'Ken Rosenberg clutching his head in a panic amidst the crossfire.',
         tag: 'VIP Escort',
         description: 'Protecting the frantic lawyer as mafia reinforcements storm the shipping docks.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'Returning to the glittering neon skyline of Caligula\'s Palace on The Strip.',
         tag: 'Safe Return',
         description: 'Delivering Ken safely back to his casino penthouse office.'
@@ -1079,7 +1079,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'freefall',
     title: 'Freefall',
     giver: 'Salvatore Leone',
-    giverAvatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-families.png',
     act: 'Las Venturas',
     location: 'Las Venturas Airport / High Altitude Sky',
     difficulty: 'Extreme',
@@ -1119,31 +1119,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'The single-engine Dodo aircraft ready for takeoff on the Las Venturas runway.',
         tag: 'Aircraft',
         description: 'The slow propeller plane CJ must push to its mechanical limits.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'Climbing through dense cloud banks at high altitude over the Pacific Ocean.',
         tag: 'High Altitude',
         description: 'Gaining critical altitude to intercept the oncoming mafia jet.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Diving into the slipstream of the incoming Forelli private jetliner.',
         tag: 'Mid-Air Stunt',
         description: 'Aligning the Dodo with the glowing corona ring just above the jet\'s tail.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-sunset.jpg',
         caption: 'Fierce gun battle inside the cramped luxury jet cabin.',
         tag: 'Close Quarters',
         description: 'Carl clearing Forelli mafia hitmen among leather passenger seats.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Smoothly touching down the captured Shamal jet in Las Venturas.',
         tag: 'Mission Complete',
         description: 'Taxing into the hangar to report victory to Don Salvatore Leone.'
@@ -1184,7 +1184,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'riot',
     title: 'Riot',
     giver: 'Carl Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/grove-street.jpg',
     act: 'Return to Los Santos',
     location: 'Mulholland / Ganton, Los Santos',
     difficulty: 'Medium',
@@ -1220,31 +1220,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The sky glowing an apocalyptic orange as riots consume Los Santos.',
         tag: 'Atmosphere',
         description: 'Smoke billowing from downtown high-rises and storefronts following the court verdict.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'Civilians carrying stolen television sets and appliances through smoky streets.',
         tag: 'Civil Unrest',
         description: 'Complete breakdown of civic order as citizens loot commercial districts.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'Molotov cocktails exploding on police cruisers and city buses.',
         tag: 'Street Violence',
         description: 'Rioters clashing with overwhelmed law enforcement at intersections.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/police-chase.jpg',
         caption: 'Carl and Sweet driving defensively through burning roadblocks.',
         tag: 'Journey',
         description: 'Maneuvering around flaming vehicle wrecks on the journey down to Ganton.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/gang-house.jpg',
         caption: 'Arrival at the fortified Grove Street cul-de-sac amidst the chaos.',
         tag: 'Homefront',
         description: 'Sweet and Carl standing guard outside the Johnson family home.'
@@ -1278,7 +1278,7 @@ export const MISSIONS_DATA: Mission[] = [
     id: 'end-of-the-line',
     title: 'End of the Line',
     giver: 'Sweet Johnson',
-    giverAvatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    giverAvatar: '/gta-assets/cj-sunset.jpg',
     act: 'Return to Los Santos',
     location: 'Big Smoke\'s Crack Fortress, East Los Santos',
     difficulty: 'Extreme',
@@ -1321,31 +1321,31 @@ export const MISSIONS_DATA: Mission[] = [
     },
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/official-art.jpg',
         caption: 'Breaching the concrete wall of Big Smoke\'s crack fortress with the SWAT tank.',
         tag: 'The Breach',
         description: 'Ramming the armored vehicle through the fortified gates in East Los Santos.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-street.jpg',
         caption: 'Fierce floor-by-floor warfare against Russian mafia and Ballas drug pushers.',
         tag: 'Fortress Assault',
         description: 'Carl fighting up the stairwells amidst chemical smoke and industrial narcotics equipment.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-attack.jpg',
         caption: 'The dramatic penthouse confrontation and shootout with Big Smoke.',
         tag: 'Showdown',
         description: 'Smoke wearing heavy body armor firing his combat shotgun in the darkened luxury lounge.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1508873696983-2df5703bc2e0?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/grove-families.png',
         caption: 'Escaping the blazing 4-story building using a fire extinguisher as time ticks down.',
         tag: 'Inferno Escape',
         description: 'Putting out wall-to-wall fires while fighting off panic-stricken guards in Night Vision.'
       },
       {
-        url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80',
+        url: '/gta-assets/cj-action.jpg',
         caption: 'The final firetruck pursuit through the burning ruins of Los Santos.',
         tag: 'Epic Climax',
         description: 'Sweet hanging onto the ladder while Carl steers alongside and blasts Tenpenny\'s escort.'
