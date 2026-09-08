@@ -1,19 +1,27 @@
 {
-  "hosting": {
-    "target": "gta-sa-full",
-    "public": "dist",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-    "cleanUrls": true,
-    "rewrites": [{ "source": "**", "destination": "/index.html" }],
-    "headers": [
-      {
-        "source": "**/*.@(js|css)",
-        "headers": [{ "key": "Cache-Control", "value": "public,max-age=31536000,immutable" }]
-      },
-      {
-        "source": "**/*.@(png|jpg|jpeg|webp|svg|woff2)",
-        "headers": [{ "key": "Cache-Control", "value": "public,max-age=604800" }]
-      }
-    ]
-  }
+  "firestore": { "rules": "firestore.rules" },
+  "storage": { "rules": "storage.rules" },
+  "hosting": [
+    {
+      "target": "gta-sa-full",
+      "public": "dist",
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+      "cleanUrls": true,
+      "rewrites": [{ "source": "**", "destination": "/index.html" }],
+      "headers": [
+        { "source": "**/*.@(js|css)", "headers": [{ "key": "Cache-Control", "value": "public,max-age=31536000,immutable" }] },
+        { "source": "**/*.@(png|jpg|jpeg|webp|svg|woff2)", "headers": [{ "key": "Cache-Control", "value": "public,max-age=604800" }] }
+      ]
+    },
+    {
+      "target": "gta-control-panel",
+      "public": "control-panel/dist",
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+      "cleanUrls": true,
+      "rewrites": [{ "source": "**", "destination": "/index.html" }],
+      "headers": [
+        { "source": "**/*.@(js|css)", "headers": [{ "key": "Cache-Control", "value": "public,max-age=31536000,immutable" }] }
+      ]
+    }
+  ]
 }

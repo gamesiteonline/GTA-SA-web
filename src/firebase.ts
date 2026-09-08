@@ -1,4 +1,6 @@
 import { getApp, getApps, initializeApp } from 'firebase/app';
+import { getFirestore } from 'firebase/firestore';
+import { getStorage } from 'firebase/storage';
 import {
   GithubAuthProvider,
   GoogleAuthProvider,
@@ -22,6 +24,8 @@ export const firebaseApp = firebaseConfigured
   ? getApps().length ? getApp() : initializeApp(firebaseConfig)
   : null;
 export const firebaseAuth = firebaseApp ? getAuth(firebaseApp) : null;
+export const firebaseDb = firebaseApp ? getFirestore(firebaseApp) : null;
+export const firebaseStorage = firebaseApp ? getStorage(firebaseApp) : null;
 
 export const authProviders = {
   google: new GoogleAuthProvider(),

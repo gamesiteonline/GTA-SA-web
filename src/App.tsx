@@ -12,6 +12,8 @@ import { SanAndreasRadarMap } from './components/SanAndreasRadarMap';
 import { PoliceScannerAndPager } from './components/PoliceScannerAndPager';
 import { FirebaseAuthPanel } from './components/FirebaseAuthPanel';
 import { ImmersiveBroadcast } from './components/ImmersiveBroadcast';
+import { LiveCommunityHub } from './components/LiveCommunityHub';
+import { BottomThreeWeaponGallery } from './components/BottomThreeWeaponGallery';
 
 const DEFAULT_COMPLETED_MISSIONS = ['big-smoke', 'ryder'];
 const DEVICE_ID_STORAGE_KEY = 'gta_sa_device_id';
@@ -160,6 +162,7 @@ export function App() {
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 sm:py-8">
         <ImmersiveBroadcast />
+        <LiveCommunityHub />
         {activeSection === 'missions' && (
           <MissionList
             missions={MISSIONS_DATA}
@@ -205,6 +208,7 @@ export function App() {
             }}
           />
         )}
+        <BottomThreeWeaponGallery weapons={WEAPONS_DATA} />
       </main>
 
       {/* Mission Detail Modal with 5+ Images & In-Depth Walkthrough */}

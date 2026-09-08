@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && request.auth.token.email == 'gamesiteonlinetz@gmail.com'; }
+    match /news/{id} {
+      allow read: if isAdmin() || (resource.data.published == true);
+      allow write: if isAdmin();
+    }
+    match /notifications/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.recipientEmail == request.auth.token.email);
+      allow create: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
+    match /presence/{uid} {
+      allow read: if isAdmin();
+      allow create, update: if signedIn() && request.auth.uid == uid;
+      allow delete: if isAdmin() || (signedIn() && request.auth.uid == uid);
+    }
+    match /releases/{id} { allow read, write: if isAdmin(); }
+    match /auditLogs/{id} { allow read, write: if isAdmin(); }
+  }
+}

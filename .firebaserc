@@ -5,8 +5,14 @@
   "targets": {
     "gamesiteonline-tz": {
       "hosting": {
-        "gta-sa-full": ["gta-sa-full"]
+        "gta-sa-full": [
+          "gta-sa-full"
+        ],
+        "gta-control-panel": [
+          "gta-control-panel"
+        ]
       }
     }
-  }
+  },
+  "etags": {}
 }
